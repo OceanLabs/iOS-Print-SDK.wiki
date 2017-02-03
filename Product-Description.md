@@ -1,0 +1,1 @@
+If `description_markdown` is missing, `description` is used along with any other information available like Price, shipping cost, size, quality guarantee etc. `description_markdown` replaces all of that
